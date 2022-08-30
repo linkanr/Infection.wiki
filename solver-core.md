@@ -4,7 +4,7 @@ The following settings can be altered:
 **[[smooth_max_density]]** will try to smooth out values over [[f@max_density]]
 **Smoothing itterations** is the number of times it tries to smooth out each frame.
 
-**Dissipation **
+**Dissipation**
 Dissipation amount is the amount of density loss as a fractional value over 1 second. A value of .1 will make a make a partice of density 1.0 loose 10% of its value in a second. 
 
 **Constant dissipation**
