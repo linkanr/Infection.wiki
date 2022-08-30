@@ -15,9 +15,13 @@ Point:
 **i[]@near_points** = The points used by both the solver as well as most microslvers. The amount can be increased with the "number of points to advect to" under the settings in the infection initialize
 
 Detail:
+
 **i@has_fuel** = A boolean telling the solver to use fuel. 
+
 **i@has_max_dens** = A boolean telling the solver to use a max value for density.
+
 **f@pt_average_dist** = The average distance between points. This is calculated automatically and is used to keep consistency when the scale change. 
+
 **i@gl_spherepoints** = A boolean telling the viewport to draw particles as spheres.
 
 The following attibutes are genereated by the solver:
