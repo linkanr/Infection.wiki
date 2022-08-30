@@ -1,5 +1,5 @@
 
-The following attributes are used by the solver core:
+The following attributes are used by the [[solver core]]:
 Attributes that should be present on the source:
 Point:
 
