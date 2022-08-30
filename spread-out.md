@@ -1,0 +1,2 @@
+This microsolver creates force towards either lower density areas or higher density areas. 
+The ramp controls how it moves. Generally a linear ramp from 0-1 will make it move towards lower areas while a ramp from 1-0 will make it move towards high density areas. 
