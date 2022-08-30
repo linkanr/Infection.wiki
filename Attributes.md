@@ -32,6 +32,6 @@ The following attibutes are genereated by the solver:
 
 **f@advected_growth** = Growth added by advection this does not effect fuel
 
-**f@extra_growth **= Growth added by smoothing etc, does not effect fuel
+**f@extra_growth**= Growth added by smoothing etc, does not effect fuel
  
  
