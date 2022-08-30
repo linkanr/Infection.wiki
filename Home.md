@@ -11,5 +11,5 @@ It will both advect as well as grow density.
 The advection is done with force(v@force) that turns into velocity(v@v) just like the pop solver. 
 The growth is handled by an attribute called f@growth that the solver adds to the current density. 
 
-See attributes for a more detailed info on attributes
+See [[attributes]] for a more detailed info on attributes
 
