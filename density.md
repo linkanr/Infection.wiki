@@ -1,0 +1,1 @@
+The main attribute used by the [[solver core]] 
