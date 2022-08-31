@@ -1,0 +1,1 @@
+Id of each particle, this is added by [[infection initialize]]
