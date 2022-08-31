@@ -1,0 +1,1 @@
+ A boolean telling the solver to use fuel.
