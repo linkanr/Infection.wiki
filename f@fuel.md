@@ -1,0 +1,1 @@
+This is subtracted when [growth](https://github.com/linkanr/Infection/wiki/growth) is added. Density can not grow if there is no fuel present
