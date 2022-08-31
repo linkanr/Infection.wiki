@@ -1,0 +1,1 @@
+ Growth added by smoothing etc, does not effect fuel
