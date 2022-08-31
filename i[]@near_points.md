@@ -1,0 +1,1 @@
+ The points used by both the solver as well as most microslvers. The amount can be increased with the "number of points to advect to" under the settings in the infection initialize
