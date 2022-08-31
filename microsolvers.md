@@ -25,6 +25,8 @@ The following microsolvers are currently released:
 
 [[reaction diffusion]]
 
+[[attribute copy]] - _NEW_
+
 
 **Utiltity**
 
