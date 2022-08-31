@@ -1,0 +1,1 @@
+Uses an external sop to add [[f@growth]] or [[v@force]] based on the [[f@density]] and/or velocity of that object
