@@ -1,0 +1,1 @@
+The average distance between points. This is calculated automatically and is used to keep consistency when the scale change.
