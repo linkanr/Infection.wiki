@@ -11,7 +11,7 @@ Point:
 
 [[f@max_density]]= this is the max amount of density a single particle can contain. If the value moves beyond this the solver will (if [[smooth_max_density]] is check) try to smoothen this out
 
-[[i@id: Id of each particle
+[[i@id]] = Id of each particle
 
 [[i[]@near_points]]= The points used by both the solver as well as most microslvers. The amount can be increased with the "number of points to advect to" under the settings in the infection initialize
 
