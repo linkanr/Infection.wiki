@@ -1,0 +1,1 @@
+ A boolean telling the viewport to draw particles as spheres.
