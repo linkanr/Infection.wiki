@@ -29,7 +29,7 @@ The following attibutes are genereated by the solver:
 
 [[f@growth]]= the amount of growth to be added each frame is divided by the timestep so a fps of 25 requires 25 in order to add 1 in one frame.
 
-[[f@temp_growth[[]]= temporary growth that is added by microsolvers and then added to the growth by the solver core
+[[f@temp_growth]]= temporary growth that is added by microsolvers and then added to the growth by the solver core
 
 [[f@advected_growth]]= Growth added by advection this does not effect fuel
 
