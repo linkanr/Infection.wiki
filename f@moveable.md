@@ -1,0 +1,1 @@
+This is the amount of density that can be advected each second. So with a framerate of 25 and moveable of 1 0.04 points of density is moved each frame
