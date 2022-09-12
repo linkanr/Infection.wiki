@@ -1,0 +1,2 @@
+The copy sop is kind of crappy atm, it works ok with interger animation but normalized float is currently not supported. 
+Its basically just a copy to points inside a loop that looks at the i@animation so be sure that you check output frame animation on the animation node 
