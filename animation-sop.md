@@ -1,4 +1,4 @@
-The animation sop is built to output a few things.
+The animation sop is a [[post sop]] built to output a few things.
 f@animation is by default a normalized attribute ranging from one to zero. But can also if frame animation is ticked instead be a int ranging from 1 to the animation lenght.
 
 Pscale can be used either for instances or just for the particles as is. There is both a temporal control as well as a global randomization.
