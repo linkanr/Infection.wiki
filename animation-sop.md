@@ -5,4 +5,4 @@ Pscale can be used either for instances or just for the particles as is. There i
 
 Orient can be built either from existing normals or if they dont exist the nodes tries to rebuild them. There are also some options for randomization 
 
-See [[using post sops]] for an example of the workflow involving animated geo, the animation node and the copy sop
+See [[animation and copy workflow]] for an example of the workflow involving animated geo, the animation node and the copy sop
