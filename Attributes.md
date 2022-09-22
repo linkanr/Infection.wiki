@@ -34,4 +34,8 @@ The following attibutes are genereated by the solver:
 [[f@advected_growth]]= Growth added by advection this does not effect fuel
 
 [[f@extra_growth]]= Growth added by smoothing etc, does not effect fuel
+
+The following attibutes are used by the post sops
+
+[[f@animation]] Can be either a normalized float ranging from 0-1 or a integer (or float) counting upwards towards the animaiton lenght in frames
  
