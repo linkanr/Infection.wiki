@@ -3,7 +3,11 @@ There is also the option of outputing the density baked as a uv map with the inf
 
 The following post sops are currently available
 [[split tag]]
+
 [[uv export]] 
+
 [[animation sop]]
+
 [[copy sop]]
 
+For a more detailed explenation on how to combine the animation sop and copy sop see [[using post sops]]
