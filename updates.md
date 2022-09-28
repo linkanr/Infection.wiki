@@ -8,3 +8,6 @@ Update to [[attribute copy]] with the option of multiplying instead of adding fr
 
 22-08-26 Intital release 
 
+<img src="https://media3.giphy.com/media/aUovxH8Vf9qDu/giphy.gif
+"/>
+
