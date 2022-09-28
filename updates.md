@@ -8,4 +8,3 @@ Update to [[attribute copy]] with the option of multiplying instead of adding fr
 
 22-08-26 Intital release 
 
-![hippo](https://media3.giphy.com/media/aUovxH8Vf9qDu/giphy.gif)
