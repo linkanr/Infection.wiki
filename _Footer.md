@@ -1,1 +1,1 @@
-[[solver core]] [[post sops]] [[attributes]] [[microsolvers]]
+[[solver core]] [[post sops]] [[attributes]] [[microsolvers]][[updates]]
