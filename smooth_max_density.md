@@ -1,2 +1,2 @@
-By checking this parameter on the [[solver core]] the solver will try to smooth out areas with a [[density]] over [[max_density]]
+By checking this parameter on the [[solver core]] the solver will try to smooth out areas with a [[density]] over [[f@max_density]]
 A higher number of iterations makes this more efficient but will also be slower 
