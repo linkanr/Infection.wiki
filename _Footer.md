@@ -1,1 +1,1 @@
-[[solver core]] [[post sops]] [[]attributes]] [[mirco solvers]]
+[[solver core]] [[post sops]] [[attributes]] [[mirco solvers]]
