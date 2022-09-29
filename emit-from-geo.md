@@ -25,7 +25,7 @@ Emits density/force outside the geometry's boundaries.
 
 * Inside:
 
-Emits density/force inside the geometry's boundaries.
+Fills density/force inside the geometry's boundaries.
 
 ![Inside](https://media.giphy.com/media/0WtrpqkJL9oTqd3PVq/giphy.gif)
 
