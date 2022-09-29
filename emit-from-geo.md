@@ -7,6 +7,8 @@ Uses an external sop to add growth and or force
 
 Transfers density/force per point. Useful if you have preexisting attributes to affect the growth.
 
+![pointBased](https://media.giphy.com/media/yMIJGPDpBSGKMAJd49/giphy.gif)
+
 * Outside:
 
 Emits density/force outside the geometry's boundaries. 
