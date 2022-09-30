@@ -15,4 +15,4 @@ Update to [[spread out]] that now works a bit more intuitively. Fix to [[emit fr
 
 
 2022-08-26
-Intital release 
+Initial release 
