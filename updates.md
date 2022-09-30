@@ -1,3 +1,6 @@
+2022-09-30
+Added support for custom vectors to be used in Ray Transfer on [[emit from geo]].
+
 2022-09-29
 Added support for velocity transfer on Inside Placement on [[emit from geo]].
 
