@@ -1,0 +1,1 @@
+Works the same as in any other solver that uses v@force. The difference here is that [[f@density]] is advected instead of @P. The amount is multiplied with timestep.
