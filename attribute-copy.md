@@ -1,1 +1,1 @@
-Uses an external sop to add [[f@growth]] or [[v@force]] based on the [[f@density]] and/or velocity of that object
+Uses an external sop to add [[f@growth]] or [[v@force]] based on the [[f@density]] and/or velocity of that object. The attributes used for adding/multiplying is matched by point numbers (as opposed to [[emit from geo]], that uses distance).
