@@ -2,11 +2,13 @@ The following microsolvers are currently released:
 
 **Force**
 
+[[advect by gradient]]
+
 [[drag]]
 
-[[spread out]] _UPDATED 22-08-31_
+[[spread out]] 
 
-[[force]] _UPDATED 22-08-31_
+[[force]] 
 
 
 **Grow**
@@ -25,7 +27,7 @@ The following microsolvers are currently released:
 
 [[reaction diffusion]]
 
-[[attribute copy]] - _NEW 22-08-31_
+[[attribute copy]] 
 
 
 **Utiltity**
