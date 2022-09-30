@@ -6,12 +6,14 @@ The following microsolvers are currently released:
 
 [[drag]]
 
-[[spread out]] 
-
 [[force]] 
+
+[[spread out]] 
 
 
 **Grow**
+
+[[attribute copy]] 
 
 [[blur]]
 
@@ -27,11 +29,9 @@ The following microsolvers are currently released:
 
 [[reaction diffusion]]
 
-[[attribute copy]] 
-
 
 **Utiltity**
 
-[[tag]]
-
 [[infection object]]
+
+[[tag]]
