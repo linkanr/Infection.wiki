@@ -5,11 +5,11 @@ What points that should get growth are controlled by the ramp.
 A ramp that is higher towards the the start looks a cells that are far away
 
 ![distance1](https://user-images.githubusercontent.com/40108832/193567762-68f45da6-ca20-4aa8-9a16-ef499fb0497d.png)
-![](https://media.giphy.com/media/TxOMLgEezMGW8c8FWn/giphy.gif)
+![](https://media.giphy.com/media/gQ2QhJScUN7aB7CC6v/giphy.gif)
 
 
 ***
 While a ramp that is higher towards the end looks at cells that are close by
 
 ![distance2](https://user-images.githubusercontent.com/40108832/193567774-6436725a-36e4-48f0-87c1-b1894884e0fe.png)
-![](https://media.giphy.com/media/1y0JhCqgJO6Al8LSjc/giphy.gif)
+![](https://media.giphy.com/media/XUDcCdpf1VGFFnp4zP/giphy.gif)
