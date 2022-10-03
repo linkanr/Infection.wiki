@@ -11,11 +11,19 @@ A sharp ramp in the middle:
 
 ![](https://media.giphy.com/media/gQ2QhJScUN7aB7CC6v/giphy.gif)
 
+
+***
+
+
 With a lower threshold value you get a more well defined structure:
 
 ![curvature2](https://user-images.githubusercontent.com/40108832/193561870-e6200919-fe2b-4103-a329-150626dd278b.png)
 
 ![](https://media.giphy.com/media/glszBQqRsWHWci0L4D/giphy.gif)
+
+
+***
+
 
 Movement amount can be used to inject velocity i the growing direction
 
