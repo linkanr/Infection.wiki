@@ -1,4 +1,6 @@
-Creates force aiming from high density towards low density
+Creates force aiming from high density towards low density.
+
+Note: This microsolver fills the same purpose as [[spread out]]. However, the result differs quite alot.
 
 
 ***
