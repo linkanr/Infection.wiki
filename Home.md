@@ -1,10 +1,5 @@
-    <html>
-      <head>
-<CENTER>
 Welcome to the Infection wiki!
-</CENTER>
-      </head>
-    </html>
+
 
 We will try to add more stuff here as soon as we have time.
 Please see the following playlist of tutorials for a basic understanding:
