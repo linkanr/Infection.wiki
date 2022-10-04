@@ -4,8 +4,8 @@ What points that should get growth are controlled by the ramp.
 
 A ramp that is higher towards the the start looks a cells that are far away
 
-![distance1](https://user-images.githubusercontent.com/40108832/193567762-68f45da6-ca20-4aa8-9a16-ef499fb0497d.png)
-![](https://media.giphy.com/media/gQ2QhJScUN7aB7CC6v/giphy.gif)
+<img src="https://user-images.githubusercontent.com/40108832/193567762-68f45da6-ca20-4aa8-9a16-ef499fb0497d.png" width="400" align="center">
+<img src="https://media.giphy.com/media/gQ2QhJScUN7aB7CC6v/giphy.gif" width="480" align="center">
 
 
 ***
