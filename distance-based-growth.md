@@ -11,5 +11,5 @@ A ramp that is higher towards the the start looks a cells that are far away
 ***
 While a ramp that is higher towards the end looks at cells that are close by
 
-![distance2](https://user-images.githubusercontent.com/40108832/193567774-6436725a-36e4-48f0-87c1-b1894884e0fe.png)
-![](https://media.giphy.com/media/XUDcCdpf1VGFFnp4zP/giphy.gif)
+<img src="https://user-images.githubusercontent.com/40108832/193567774-6436725a-36e4-48f0-87c1-b1894884e0fe.png" width="400" align="center">
+<img src="https://media.giphy.com/media/XUDcCdpf1VGFFnp4zP/giphy.gif" width="480" align="center">
