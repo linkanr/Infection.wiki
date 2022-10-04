@@ -1,0 +1,2 @@
+This nodes basically splits the cells in two streams, blurs them by diffrent amounts and combines them. This creates a reaction diffusion effect. 
+See this short tutorial for more info [Reaction Diffusion](https://vimeo.com/743065590) 
