@@ -1,5 +1,5 @@
 Welcome to the Infection wiki!
-{{center | We will try to add more stuff here as soon as we have time.}}
+We will try to add more stuff here as soon as we have time.
 Please see the following playlist of tutorials for a basic understanding:
 https://vimeo.com/showcase/9648101
 
