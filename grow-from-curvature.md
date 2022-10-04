@@ -7,7 +7,7 @@ The ramp can be used to give a more general grow or smaller more defined growth.
 
 A sharp ramp in the middle:
 
-<img src="https://user-images.githubusercontent.com/40108832/193560894-26e4fcfc-053b-439e-b58d-9e027106c14f.png" width="360" align="center">
+<img src="https://user-images.githubusercontent.com/40108832/193560894-26e4fcfc-053b-439e-b58d-9e027106c14f.png" width="420" align="center">
 
 <img src="https://media.giphy.com/media/ZslqP9xNGYR6PqtH8J/giphy.gif" width="480" align="center">
 
