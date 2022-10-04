@@ -1,5 +1,7 @@
 When using [[animation sop]] and [[copy sop]] there are few things to consider. All of the examples below uses the tag system for driving animation set in the [[animation sop]]
 
+Here is a short tutorial explaining the workflow: [Animation Workflow](https://vimeo.com/756793822)
+
 The [[animation sop]] has a default of just outputing a normalize [[f@animation]] attribute that can be used to drive animated geo.
 This can i turn be tweaked by changing the animation lenght as well as the animation ramp. 
 
