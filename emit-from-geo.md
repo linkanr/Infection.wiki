@@ -1,5 +1,8 @@
 Uses an external sop to add growth and or force
 
+Short tutorial: [Emit from geo](https://vimeo.com/743065234)
+
+
 ***
 **Emission Placement**
 
