@@ -10,9 +10,9 @@ Short tutorial: [Emit from geo](https://vimeo.com/743065234)
 
 Transfers density/force per point. Useful if you have preexisting attributes to affect the growth.
 
-<img src="https://user-images.githubusercontent.com/53443024/194008480-207c1610-998a-44d0-9440-0925e6c9f1da.png" align="center" width="400">
+<img src="https://user-images.githubusercontent.com/53443024/194008480-207c1610-998a-44d0-9440-0925e6c9f1da.png" align="center" width="480">
 
-<img src="https://media.giphy.com/media/yMIJGPDpBSGKMAJd49/giphy.gif" align="center" width="480">
+<img src="https://media.giphy.com/media/yMIJGPDpBSGKMAJd49/giphy.gif" align="center" width="400">
 
 # 
 
