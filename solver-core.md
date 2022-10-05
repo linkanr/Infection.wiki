@@ -1,4 +1,4 @@
-The solver core works with the given [[attributes]] that is initialized in combination with the [[microsolvers]]. 
+The solver core works with the given [[attributes]] that is initialized in combination with the [[microsolvers | list of microsolvers]]. 
 
 The following settings can be altered:
 
