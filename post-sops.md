@@ -11,4 +11,4 @@ The following post sops are currently available
 
 [[copy sop]]
 
-For a more detailed explenation on how to combine the animation sop and copy sop see [[animation and copy workflow]]
+For a more detailed explanation on how to combine the animation sop and copy sop see [[animation and copy workflow]]
