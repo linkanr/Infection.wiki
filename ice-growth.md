@@ -9,8 +9,6 @@ The point distribution, as well as "number of points to advect to" (under the se
 
 To emulate the shape of a snowflake, you need to distribute the points hexagonally (to match ice's crystalline structure). You can do this with the "divide" SOP and "compute dual" enabled, and then extract centroid on the primitives. It should look like the image on the right. Then you need to set "number of points to advect to" to 7 (1 self + 6 neighboring points).
 
-
-
 ***
 
 
