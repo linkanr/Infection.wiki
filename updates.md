@@ -1,3 +1,12 @@
+2022-12-16
+Version 2.0
+New sop solver
+Group support for all microsolves
+Complete rework of visualiztion
+2 new microsolvers - Cell split and Ice growth
+Fast configure setups for a fast workflow
+Tons of minor changes and bugfixes
+
 2022-09-30
 Added support for custom vectors to be used in Ray Transfer on [[emit from geo]].
 
