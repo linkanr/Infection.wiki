@@ -19,6 +19,8 @@ The following microsolvers are currently released:
 
 [[build sharp]]
 
+[[cell split]]
+
 [[distance based growth]]
 
 [[emit from geo]]
@@ -27,7 +29,11 @@ The following microsolvers are currently released:
 
 [[grow from curvature]]
 
+[[ice growth]]
+
 [[reaction diffusion]]
+
+[[volume sample]]
 
 
 **Utiltity**
