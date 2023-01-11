@@ -7,7 +7,7 @@ Uses an external sop to add [[f@growth]] or [[v@force]] based on the [[f@density
 
 ![layout](https://user-images.githubusercontent.com/53443024/193785017-17432228-763e-45b4-9fd5-6c4c346d69db.png)
 
-The points used for Infection is split into two parts. The first is initialized and sourced as the Infection Object. The second stream recieves an animated noise and then is connected to the second input.
+The points used for Infection is split into two parts. The first is initialized and sourced as the Infection Object. The second stream recieves an animated noise and is then connected to the second input.
 
 Animated noise:
 <img src="https://media.giphy.com/media/JEafMWngQhm6NYnHH9/giphy.gif" align="center">
