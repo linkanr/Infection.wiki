@@ -10,3 +10,5 @@ It is highly recommended to use the "Alembic" Copy Mode. It's the fastest method
 To use this mode: start by exporting your source-geometry as an alembic. Add an "alembic" sop (Alembic Delayed Load Primitives) and connect it to "infection copy". That's it!
 
 _Note: The viewport tends to bug when viewing the copied alembics and it might look like the animation offset only works for a few object, or none at all. Add an "Unpack" sop to check if the issue resolves. If the alembics look normal unpacked, they will be rendered correctly as packed so no worries._
+
+See [[animation and copy workflow]] for an example of the workflow involving animated geo, the animation node and the copy sop.
