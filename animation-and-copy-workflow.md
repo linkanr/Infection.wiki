@@ -9,7 +9,7 @@ The core elements to get the animation workflow going are three nodes:
 
 ## Tag
 Start by adding the [[tag]] microsolver in your infection system (or enable "Tag" under the "Output" tab if you're using the Infection SOP Solver). The tag node has a threshold parameter, and when a particle's density value exceeds the threshold, the particle will be tagged and the @tag_time attribute will be stored to drive the offset animation. 
-Here's a visualization of the the tagged particles:
+Here's a visualization of the tagged particles:
 
 <img src="https://media.giphy.com/media/8s5z5bpZqLCmH9kVvT/giphy.gif">
 
