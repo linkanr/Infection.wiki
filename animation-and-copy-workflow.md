@@ -41,7 +41,7 @@ Next up we will add the [[copy sop]]. Start by changing the parameters: "Copy Mo
 
 <img src="https://user-images.githubusercontent.com/53443024/215776991-e3c3f715-70d7-4d1a-99ae-f98ba56c0a96.png">
 
-Speaking of source geometry, let's prepare on right now! In this example we'll use a simple cube with a bend sop animation. 
+Speaking of source geometry, let's prepare one right now! In this example we'll use a simple cube with a bend sop animation. 
 
 <img src="https://media.giphy.com/media/uo7DXomFQA5CD4EkbI/giphy.gif">
 
