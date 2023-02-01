@@ -4,9 +4,9 @@ Short tutorial: [Emit from geo](https://vimeo.com/743065234)
 
 
 ***
-**Emission Placement**
+## Emission Placement
 
-* Point Based:
+### Point Based:
 
 Transfers density/force per point. Useful if you have preexisting attributes to affect the growth.
 
@@ -16,7 +16,7 @@ Transfers density/force per point. Useful if you have preexisting attributes to 
 
 # 
 
-* Outside:
+### Outside:
 
 Emits density/force outside the geometry's boundaries. 
 
@@ -35,7 +35,7 @@ Emits density/force outside the geometry's boundaries.
 
 # 
 
-* Inside:
+### Inside:
 
 Fills density/force inside the geometry's boundaries.
 
@@ -45,9 +45,9 @@ Fills density/force inside the geometry's boundaries.
 
 ***
 
-**Transfer Method**
+## Transfer Method
 
-* Contact:
+### Contact:
 
 Emits density/force by proximity from the source's points. (Based on the Attribute Transfer sop)
 
@@ -57,7 +57,7 @@ Emits density/force by proximity from the source's points. (Based on the Attribu
 
 # 
 
-* Ray:
+### Ray:
 
 Rays density/force from a distance. (Based on the Ray sop)
 
