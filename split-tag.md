@@ -33,6 +33,6 @@ Dead:
 
 ## Tag Duration
 
-Adjusting the parameter "Tag Duration" dictates the duration (in frames) the particles will remain in the "Alive" output.
+Adjusting the parameter "Tag Duration" dictates the duration (in frames) the particles will remain in the "Alive" output after being tagged.
 
 <img src="https://media.giphy.com/media/SaFFoL4QXQJiZxemTr/giphy.gif">
