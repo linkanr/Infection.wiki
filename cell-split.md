@@ -21,4 +21,4 @@ Relative resolution:
 This is a downsample in order to make the solver run faster. It lowers precision a bit but can give a little speed boost.
 
 Maintain shape:
-This is a experiential gradiant advection that tries to keep the cells shape a little better.  
+This is a experiential gradiant advection that tries to keep the cells shape a little better and give it a little bit more organic look. This should probably be kept quite low 
