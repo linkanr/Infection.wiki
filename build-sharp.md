@@ -1,0 +1,1 @@
+Build/Sharp is just a ramp that density is passed through in order to either increase it och sharpen it. 
