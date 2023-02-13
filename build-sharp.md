@@ -9,7 +9,7 @@ Now lets see how a basic sharping with the default setting effects this: <P>
 As seen this makes the growth a lot slower since its removing the low values and therefore speeding it down.
 
 Another option is the unsharp mask that uses an unsharp filter to exaggerate the contrast <P>
-<img src = "https://user-images.githubusercontent.com/40108832/218499206-6b2feba0-4674-408f-b516-a77e25980283.gif" align = "center">
+<img src = "https://user-images.githubusercontent.com/40108832/218499206-6b2feba0-4674-408f-b516-a77e25980283.gif" align = "center"><P>
 This doesnt slow it down but can cause quite a lot of artifacts. 
 
 
