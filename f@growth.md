@@ -1,1 +1,0 @@
-The amount of growth to be added each frame is divided by the timestep so a fps of 25 requires 25 in order to add 1 in one frame.
