@@ -1,4 +1,4 @@
-Just like Vellum the infection needs to be initialized, this is done with this node. If you use [[Infection SOP Solver]], the attributes are initialized automatically.
+Just like Vellum the infection needs to be initialized, this is done with this node. If you use the Infection [[SOP Solver]], the attributes are initialized automatically.
 It creates the following attributes:
 
 [f@density](https://github.com/linkanr/Infection/wiki/f%40density) 
