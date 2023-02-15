@@ -68,8 +68,8 @@ Rays density/force from a distance. (Based on the Ray sop)
 > Options:
 
 > You can enable Scale Emission by Distance to create a falloff based on the distance from the emission geo.
-> Points under Min Distance will be multiplied with 1.
-> Points over Max distance will be multiplied with 0.
+> Points under Min Distance will be multiplied by 1.
+> Points over Max distance will be multiplied by 0.
 
 <img src="https://user-images.githubusercontent.com/53443024/194010028-be0cf2c3-65e1-42be-827a-2b96f43db2a5.png" align="center" width="480">
 
