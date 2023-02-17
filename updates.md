@@ -1,3 +1,31 @@
+2023-02-17
+Version 2.1
+
+Core:
+- Update to how the solver core handles force so its more stable with increased substeps
+- New advanced options for the solver core that makes it easier to integrate with other solvers.
+
+Micro solvers:
+- Added Thumbs for minisolvers
+- Help buttons with links to wikipage and explanatory gifs
+- Option to visualize noise for microsolvers
+- New algorithm for cell splitt making it more stable
+- Update to Build sharp so it also has unsharp mask option
+
+Post nodes:
+- Complete rework of copy node to support animated alembics
+- Complete rework of the uv node to support manually added cops and
+support for dithering and more resolution in uv-distorted areas.
+
+Other changes:
+- Example hips available for download
+- Rework of the cofigure nodes so that they now use the sop solver.
+- Lots of bug-fixes
+
+
+
+
+
 2022-12-16
 Version 2.0
 New sop solver
