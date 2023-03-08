@@ -53,5 +53,7 @@ I mentioned this at [[copy sop]], but it's important to note when using the alem
 
 You can debug this by appending an unpack sop. If the issue resolves, you're good to go and may keep the primitives packed. It'll look normal in the render, no worries :)
 
+_Note: When rendering packed alembics in Redshift, you need to turn on "Enable Alembic Procedural" in the Redshift ROP._
+
 # Result
 <img src="https://media.giphy.com/media/JpB6qqtvEHumeIJRUZ/giphy.gif">
