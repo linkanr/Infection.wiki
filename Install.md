@@ -1,0 +1,1 @@
+Just download the files and put them in your otls folder, useally under /documents/houdini_version/otls
